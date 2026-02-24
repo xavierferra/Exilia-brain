@@ -1,0 +1,21 @@
+{
+  "name": "exilia-brain",
+  "owner": {
+    "name": "xavierferra"
+  },
+  "metadata": {
+    "description": "D&D 5e 2024 campaign knowledge manager for the Exilia campaign",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "dnd-companion",
+      "description": "D&D 5e 2024 companion for tracking rules, world lore, characters, session notes, and generating DALL-E image prompts during an ongoing campaign",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/dnd-companion"
+      ]
+    }
+  ]
+}
