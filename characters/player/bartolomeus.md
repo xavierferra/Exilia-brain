@@ -120,3 +120,8 @@ Bartolomeus cree que en los archivos secretos de los Runólogos existe la cura. 
 - Sesión 001: inicio en **[[El Oso Borracho]]**, taberna en cruce de caminos cerca de [[Puerto de Hierba]]
 - **Objeto adquirido (sesión 001):** Colgante con forma de huella de perro — símbolo de [[Los Perros Pardos]]. Útil para hacerse pasar por miembro de la banda.
 - **Información obtenida (sesión 001):** Los Perros Pardos (banda); su líder es [[Garrik]] (exguardia de Puerto de Hierba); existe [[El Cuerpo de Supervisión Taumatúrgica]] ("Los Morados") que regula la magia en Exilia.
+- **Sesión 002:** Investiga el río al norte de [[El Oso Borracho]] y confirma un brote de [[Necronela]] vinculado a muertos vivientes y un talismán de [[La Voz de las Cenizas]].
+- **Sesión 002:** Comparte guardia y confidencias con el grupo; descubre que Randro quiere erradicar la Necronela, Granus busca a su tribu desaparecida y Kragh persigue venganza ligada posiblemente a [[Los Perros Pardos]].
+- **Sesión 002:** Encuentra dos pociones de curación y entrega una a [[Granus]].
+- **Sesión 002:** Enseña lengua enana a Toredin en [[El Oso Borracho]].
+- **Sesión 002:** Consulta sus libros sobre ogros y participa en la resolución no violenta del problema del puente, convenciendo al ogro y a su familia de abandonarlo.

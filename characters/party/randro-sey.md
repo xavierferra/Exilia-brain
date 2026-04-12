@@ -73,3 +73,7 @@
 *Actualizar aquí con información descubierta en juego.*
 
 - Miembro del grupo desde el inicio — **[[El Oso Borracho]]**, taberna en cruce de caminos cerca de [[Puerto de Hierba]]
+- **Sesión 002:** Entra con [[Bartolomeus]] en la casa desde la que parece emanar la corrupción del río.
+- **Sesión 002:** Reconoce síntomas de [[Necronela]] y deja entrever conocimiento previo de la plaga, aunque se muestra reservado.
+- **Sesión 002:** Revela que uno de sus grandes objetivos es terminar con la Necronela.
+- **Sesión 002:** Convence con palabras a un ogro y a su familia para que abandonen el puente sin necesidad de combate.

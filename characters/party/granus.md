@@ -70,3 +70,6 @@
 *Actualizar aquí con información descubierta en juego.*
 
 - Miembro del grupo desde el inicio (taberna en cruce de caminos, cerca de [[Puerto de Hierba]])
+- **Sesión 002:** Examina el ganado muerto junto al río y concluye que los síntomas apuntan a [[Necronela]].
+- **Sesión 002:** Recibe una poción de curación encontrada por [[Bartolomeus]].
+- **Sesión 002:** Revela que busca a miembros desaparecidos de su tribu y sospecha que [[Los Perros Pardos]] podrían haberlos secuestrado.

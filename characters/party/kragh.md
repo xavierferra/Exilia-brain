@@ -68,3 +68,6 @@
 *Actualizar aquí con información descubierta en juego.*
 
 - Miembro del grupo desde el inicio — **[[El Oso Borracho]]**, taberna en cruce de caminos cerca de [[Puerto de Hierba]]
+- **Sesión 002:** Explora el exterior de la casa contaminada mientras [[Bartolomeus]] y [[Randro Sey]] inspeccionan el interior.
+- **Sesión 002:** Surge la sospecha de que podría haber sido expuesto a [[Necronela]], aunque no se confirma.
+- **Sesión 002:** Revela que busca venganza contra antiguos compañeros que le traicionaron; cree que están relacionados con [[Los Perros Pardos]].

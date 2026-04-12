@@ -1,0 +1,48 @@
+# Sesión 002 — Notas en bruto
+
+- Noche tranquila en [[El Oso Borracho]], pero el grupo duerme cansado y con inquietud por la noticia de [[El Cuerpo de Supervisión Taumatúrgica]] ("Los Morados").
+- Por la mañana revisamos el estado de la taberna: no sobra el agua.
+- Toredin explica que su intento de huerto se pudre de dentro hacia fuera.
+- Decidimos investigar el río y marchamos hacia el norte.
+- Tras medio día de camino encontramos una zona con hedor insoportable.
+- Hallamos vacas muertas con llagas; las plantas están podridas y rezuman un líquido pegajoso.
+- Granus examina los cadáveres y concluye que parece [[Necronela]].
+- Recordatorio importante sobre la Necronela:
+  - Plaga mágica creada por [[Saltherion el Inmortal]] durante la [[Guerra contra los muertos]].
+  - Diseñada para debilitar ciudades antes de los asedios.
+  - Síntomas conocidos: fiebre alta, manchas necróticas, degeneración interna.
+  - Se teme que [[La Voz de las Cenizas]] esté detrás de brotes recientes en [[Exilia]].
+- Seguimos río arriba.
+- Al atardecer encontramos una casa de la que parece emanar la podredumbre.
+- [[Bartolomeus]] y [[Randro Sey]] entran con sigilo; [[Kragh]] y [[Granus]] inspeccionan el exterior.
+- En el interior hay signos de lucha, un collar y un saquito.
+- Fuera hay dos cadáveres purulentos; parecen el foco de la corrupción del río.
+- Los cadáveres resultan ser zombis; combatimos contra ellos.
+- Dentro de la casa aparecen fantasmas alrededor de las hogueras; Bartolomeus y Randro los derrotan.
+- Encontramos restos quemados de humanoides, aparentemente sacrificados.
+- Hallamos un talismán vinculado a [[La Voz de las Cenizas]].
+- Surge la sospecha de que [[Kragh]] pueda estar infectado por Necronela.
+- Randro afirma reconocer los síntomas, pero se muestra muy reservado; queda pendiente hablarlo más adelante.
+- Bartolomeus encuentra dos pociones de curación y entrega una a [[Granus]].
+- Esa noche el grupo comparte cómo llegó a [[El Oso Borracho]].
+- Motivaciones reveladas:
+  - Randro quiere acabar con la Necronela.
+  - Granus busca a miembros desaparecidos de su tribu; sospecha de [[Los Perros Pardos]].
+  - Kragh busca venganza contra antiguos compañeros que le traicionaron; cree que tienen relación con [[Los Perros Pardos]].
+- Al día siguiente regresamos a [[El Oso Borracho]] para avisar de que el problema del río era Necronela.
+- Advertimos a la gente de la taberna que extreme la cautela con posibles infectados.
+- Después de cenar, Bartolomeus enseña idioma enano a Toredin.
+- Antes de dormir, Bartolomeus consulta sus libros sobre ogros:
+  - Son grandes, torpes y por lo general poco brillantes.
+  - Algunos hablan común.
+- Al día siguiente marchamos hacia el puente para tratar con el ogro Tragacarros.
+- Caminamos medio día hasta el puente.
+- Descubrimos que Tragacarros vive bajo el puente con su familia: su mujer y su hijo.
+- En vez de combatir, intentamos engañarlo para que abandone el lugar.
+- Randro logra sonsacarle detalles sobre su situación y la de su familia.
+- Han bebido agua contaminada por la podredumbre, aunque no muestran síntomas.
+- Convencemos a Tragacarros, a su mujer y a su hijo de que necesitan ayuda.
+- Nos entregan una caja misteriosa con una dirección en la ciudad cercana para que la llevemos.
+- Les persuadimos para que viajen río arriba y abandonen el agua contaminada.
+- Resolvemos la amenaza del puente usando la cabeza en vez del acero.
+- Plan inmediato: volver a [[El Oso Borracho]] con buenas noticias.

@@ -15,7 +15,10 @@ Construcción de madera tosca. Letrero de madera a la entrada con el nombre. Ton
 
 - Primera sesión: [[Bartolomeus]], [[Granus]] y [[Kragh]] se conocen aquí.
 - Lugar de inicio de la aventura.
+- En la sesión 002 se confirma que el río cercano estaba contaminado por [[Necronela]], afectando el suministro de agua y el pequeño huerto de Toredin.
+- El grupo regresó aquí tras localizar el foco de corrupción y alertó a sus habitantes del peligro de infección.
 
 ## Notas
 
-> Pendiente de ampliar con detalles del DM y lo que ocurrió en la primera sesión.
+- Toredin mantiene la taberna y había intentado levantar un pequeño huerto.
+- La escasez de agua se volvió una preocupación inmediata al detectarse la contaminación del río.
