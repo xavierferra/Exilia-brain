@@ -1,0 +1,39 @@
+# Sesión 003 — Notas en bruto (10/05)
+
+- Regresamos a [[El Oso Borracho]] y brindamos por el éxito de la misión. Los caminos están libres y las ciudades vuelven a estar conectadas.
+- Chispas investiga la caja obtenida de Tragacarros. Conclusión: no está relacionada con los enanos. Pierde el interés.
+- Granus y Kragh salen a hablar con Toredin, que se encarga del huerto. Ha plantado verduras pero no sabe mucho de cultivarlas.
+- Chispas habla con Meridyn sobre ruinas enanas.
+  - Meridyn explica que los enanos eran especialmente buenos protegiendo sus ruinas y que son muy peligrosas.
+- El grupo hace un espantapájaros para el huerto de Toredin.
+- Se decide partir hacia [[Puerto de Hierba]] al día siguiente.
+- Antes de dormir, Chispas y Toredin siguen practicando enano.
+- Temprano en la mañana parten hacia Puerto de Hierba. El día transcurre sin incidentes.
+- Al buscar dónde pasar la noche ven una columna de humo.
+- Se acercan: es una granja que ha ardido recientemente.
+- Granus manda al búho: todo ha ardido recientemente, no se ven animales, los cultivos están quemados, hay 3 cuerpos en el suelo.
+- Entre los edificios hay gran cantidad de huellas: rastros de cosas arrastradas, patas de animales y mucho movimiento.
+- Un edificio está totalmente calcinado. En otro hay 3 cuerpos (una mujer, una chica joven y un hombre).
+- El hombre todavía está vivo. Dice que los [[Los Perros Pardos]] les atacaron.
+- Granus atiende sus heridas. Kragh empieza a cavar tumbas para la familia. Randro rastrea las huellas y encuentra un rastro que se dirige hacia unas rocas más allá de la granja.
+- Chispas investiga la zona: han participado varias personas. Las huellas de animales corresponden a ganado robado por los bandidos.
+- Chispas no le cuadra el rastro que encontró Randro y calcula entre 6 y 10 atacantes.
+- Kragh intenta despertar al granjero, sin éxito. Deciden acabar de enterrar a la familia y buscar un lugar donde cuidar al granjero y pasar la noche.
+- Al día siguiente despiertan al granjero, que se llama Robert. Le dicen que vaya a [[El Oso Borracho]]; Chispas le escribe una nota para que le acepten.
+- Robert dice que se identificaron como Perros Pardos pero no iban muy bien equipados.
+- El grupo sigue las huellas de los supuestos bandidos. El rastro lleva a un pequeño afluente y las huellas desaparecen en el agua. Parece que usaron barca o el río para huir. Rastro perdido.
+- Vuelven hacia Puerto de Hierba. La ciudad está amurallada y tiene puerto de río.
+- Al llegar encuentran un enano con capa y broche inspeccionando una valla rota con una jauría de perros. Al fondo, trabajadores intentan devolver al redil ganado escapado.
+- El enano es Derek Veimar, miembro del consejo de Puerto de Hierba.
+- Derek dice que ha habido robos de ganado en la zona y no saben quién ha sido. El grupo le informa de los Perros Pardos y le cuenta lo de la granja de Robert; le dice que usaron el río para escapar.
+- Derek recomienda hablar con Ederik Monteluz, miembro del consejo a cargo del puerto y el comercio. Cree que los bandidos venden el botín de contrabando en el mercado.
+- Derek ofrece dos opciones: seguir un rastro de olor con sus perros, o hablar con Ederik (en la plaza del mercado).
+- Recompensa: 5 piezas de oro por cabeza de Los Perros Pardos + 5 piezas de oro por oreja de gnoll.
+- Direcciones dadas: Remedios Verdealba (tienda de alquimia), La Cuerda Floja (posada en el puerto), La Jarra del Pozo (posada en el mercado).
+- Menciona el Callejón de los Repollos: lugar con mala fama, posible relación con la magia.
+- El grupo decide ayudar a Derek a seguir el rastro de los robos con sus perros.
+- Atraviesan granjas saltando vallas. Derek dice que los bandidos son muy buenos desapareciendo rápido y ocultando huellas.
+- Siguen el rastro hasta una arboleda. Encuentran rastros de sangre y partes de animales.
+- Continúan y encuentran el cadáver de un caballo y varias vacas. Están en los huesos, completamente masticados.
+- ¡5 gnolls atacan desde el bosque! Combate. El grupo vence.
+- Entre los muertos encuentran 2 cadáveres de Perros Pardos y bastante ganado masticado.

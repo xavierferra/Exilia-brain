@@ -94,3 +94,51 @@ Each paragraph should carry the narrative forward.]
 - Save the file to `sessions/session-NNN/narrative.md`
 - Suggest updating the session log in relevant character profiles if major events occurred
 - Suggest git commit: `"Session NNN: add in-character narrative"`
+
+---
+
+## Key Points Recap
+
+After saving the narrative, always produce a **super-synthetic recap** of the session.
+
+Save it to `sessions/session-NNN/recap.md` and also display it directly in chat so the player sees it immediately.
+
+### What to include (only if it occurred in this session)
+
+- **NPCs conocidos** — name, who they are, one key fact
+- **Información nueva** — plot reveals, lore learned, secrets uncovered
+- **Decisiones tomadas** — choices the party made that will have consequences
+- **Hilos abiertos** — things left unresolved, pending, or to follow up
+- **Recompensas / objetos** — gold, items, favors owed
+- **Estado actual** — where the party is and what comes next
+
+### Format
+
+```markdown
+# Recap — Sesión NNN (DD/MM)
+
+## NPCs conocidos
+- **Nombre** — rol; hecho clave
+
+## Información nueva
+- bullet conciso
+
+## Decisiones tomadas
+- bullet conciso
+
+## Hilos abiertos
+- bullet conciso
+
+## Recompensas
+- bullet conciso
+
+## Dónde estamos
+One sentence: location and immediate next step.
+```
+
+### Rules for the recap
+
+- Maximum 15 bullets total across all sections. Cut ruthlessly.
+- Omit any section that has nothing to add.
+- No narrative prose — only facts the player needs to remember.
+- Write in Spanish to match the campaign language.

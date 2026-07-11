@@ -125,3 +125,19 @@ Bartolomeus cree que en los archivos secretos de los Runólogos existe la cura. 
 - **Sesión 002:** Encuentra dos pociones de curación y entrega una a [[Granus]].
 - **Sesión 002:** Enseña lengua enana a Toredin en [[El Oso Borracho]].
 - **Sesión 002:** Consulta sus libros sobre ogros y participa en la resolución no violenta del problema del puente, convenciendo al ogro y a su familia de abandonarlo.
+- **Sesión 003 (10/05):** Investiga la caja de Tragacarros y descarta relación con los enanos. Pierde el interés.
+- **Sesión 003:** Habla con [[Meridyn]] sobre ruinas enanas — confirmación de que son extremadamente peligrosas y están activamente protegidas.
+- **Sesión 003:** Ayuda a construir un espantapájaros para el huerto de Toredin.
+- **Sesión 003:** Continúa clases de enano con Toredin antes de partir.
+- **Sesión 003:** Investiga la granja incendiada: estima entre 6 y 10 atacantes (Perros Pardos); encuentra evidencias de ganado robado. El rastro se pierde en un afluente del río.
+- **Sesión 003:** Escribe nota de recomendación para Robert (granjero superviviente) para que sea acogido en [[El Oso Borracho]].
+- **Sesión 003:** Llega a [[Puerto de Hierba]]. Contacto con [[Derek Veimar]] (miembro del consejo). Información: robos de ganado, recompensa de 15 PO por Perro Pardo entregado.
+- **Sesión 003:** Sigue el rastro con los perros de Derek → arboleda → gnolls → 5 gnolls muertos, 2 cadáveres de Perros Pardos encontrados.
+- **Sesión 004 (07/06):** Cobra a Derek (40 PO totales / 10 PO por jugador). Advierte a Derek sobre La Voz de las Cenizas y el riesgo al río Ronar.
+- **Sesión 004:** Habla en enano con Derek; confirma ubicación de Karak Melvor (Sierra del Guardián) y obtiene referencia de Shibuya Orkin como posible contacto para info sobre la Mansión Von Berg.
+- **Sesión 004:** Contacto con [[Liria Verdealba]] (alquimista, única de Puerto de Hierba); encargo activo: recolectar plantas medicinales en cuevas húmedas al sur → 80 PO + libro de jardinería para Toredin.
+- **Sesión 004:** Identifica un falso alquimista (Berrick Sal) en el mercado; contratado como informante para mañana (nombres de vendedores sin sello).
+- **Sesión 005 (05/07):** Observa a [[Shibuya Orkin]] en el mercado — identifica su sistema de préstamos como extorsión encubierta. Decide ayudar a Ulgor (semi-orco deudor).
+- **Sesión 005:** Usa **Mano de Mago** para distraer guardias → detectado como magia → grupo detenido y encarcelado.
+- **Sesión 005:** Liberado por [[Derek Veimar]] (multa 15 PO). Consecuencias: -2 reputación consejo Puerto de Hierba. **Kassian Bal** (Morado) los vigila activamente.
+- **Sesión 005:** En cueva al sur: cruza río subterráneo a nado. Esquiva hongo sónico tapándose los oídos y saliendo del rango. Grupo descansa tras eliminar el hongo.

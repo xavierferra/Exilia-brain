@@ -26,6 +26,10 @@ Nuestro plan de "somos mercenarios buscando empleo" falló estrepitosamente. No 
 
 **El "Secretito" de Kragh:** Encontró una trampilla con 80 piezas de oro, 2 dagas y 1 poción de curación. Se lo quedó todo sin decir ni "miau". Habrá que vigilarle las bolsas, que el oro pesa y puede desequilibrarle el hacha.
 
+## 🔮 Randro y los Caldereros
+
+Randro exhibió sus habilidades de adivinación del futuro ante los **Caldereros**. Fue el primer escenario en que la gente le vio actuar como adivino — lo que explica que tiempo después alguien en Puerto de Hierba le reconociera como "Randro el Magnífico, el adivino de los Caldereros".
+
 ## 🟣 Notas sobre la Magia: El Cuerpo de Supervisión Taumatúrgica
 
 Nadia nos puso al tanto de **"Los Morados"**. Al parecer, si usas magia en Exilia, estos tipos quieren saberlo. Otorgan talismanes para controlar el uso de la magia. Como si no tuviéramos suficiente con los bandidos, ahora también inspectores de conjuros.

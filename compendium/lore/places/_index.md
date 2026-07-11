@@ -9,6 +9,7 @@ Cities, towns, dungeons, regions, and other locations encountered in the campaig
 - [reino-de-los-muertos.md](reino-de-los-muertos.md) — El antiguo Faerûn bajo dominio de Saltherion el Inmortal; campo de ceniza, agua verdosa, cristales fúnebres
 
 ### Asentamientos
+- [cenobria.md](cenobria.md) — Ciudad en el delta del Rotnar, sur de Puerto de Hierba; sin noticias desde hace dos semanas (sesión 004)
 - [karak-tildur.md](karak-tildur.md) — Ciudad enana en Daz Tildur; túnel que cruza las montañas; última barrera vs. el Reino de los Muertos; el Gran Cuerno de Gromdur
 - [puerto-de-hierba.md](puerto-de-hierba.md) — Villa ribereña en el Valle del Rotnar; centro comercial; gobierno por consejo; independencia frágil
 - [valdemijo.md](valdemijo.md) — Aldea en las Praderas de Tirqua; el mercado semanal más famoso de Exilia

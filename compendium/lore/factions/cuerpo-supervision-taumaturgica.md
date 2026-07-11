@@ -33,3 +33,4 @@ Su existencia tiene sentido directo con el [[Taumacidio]]: el miedo ancestral a 
 - Contexto histórico: [[Taumacidio]]
 - Fuente de información: [[Nadia]]
 - Afecta a: [[Bartolomeus]], [[Granus]], [[Randro Sey]]
+- **Sesión 003:** Un miembro de Los Morados acompaña a [[Ederik Monteluz]], miembro del consejo de [[Puerto de Hierba]] encargado del puerto y el comercio. Motivo desconocido — ¿escolta, vigilancia, alianza?
